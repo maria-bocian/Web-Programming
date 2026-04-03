@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tabel lab3</title>
+    <style>
+    table {
+      border-collapse: collapse;  
+    }
+
+    th, td {
+      border: 1px solid black;
+      padding: 8px 12px;
+      border-radius: 20px;
+    }
+  </style>
+</head>
+<body>
+    <h1>
+        Table of salaries
+    </h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Salary</th>
+             </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Maria</td>
+                <td>21</td>
+                <td>5000</td>
+            </tr>
+            <tr>
+                <td>Karina</td>
+                <td>20</td>
+                <td>4400</td>
+            </tr>
+            <tr>
+                <td>Mihai</td>
+                <td>5</td>
+                <td>7000</td>
+            </tr>
+            <tr>
+                <td>Vanessa</td>
+                <td>22</td>
+                <td>3700</td>
+            </tr>
+            <tr>
+                <td>Alex</td>
+                <td>12</td>
+                <td>6000</td>
+            </tr>
+        </tbody>
+    </table>
+    <div>
+        <h2>Add new row</h2>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age">
+        <label for="salary">Salary:</label>
+        <input type="number" id="salary" name="salary">
+        <button id="addRow">Add Row</button>
+        
+    </div>
+
+  <script src="lab3.js"></script>  
+</body>
+</html>
+

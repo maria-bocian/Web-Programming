@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bar Chart</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    #chart {
+      display: flex;
+      align-items: flex-end;
+      gap: 10px;
+      height: 300px;
+      border-bottom: 2px solid black;
+      margin-top: 20px;
+      transform: scaleY(-1);
+      align-items: flex-end;
+      padding: 10px;
+    }
+
+    .bar {
+      width: 50px;
+      background-color: rgb(184, 71, 165);
+      transition: height 1s ease;  
+       
+      
+    }
+  </style>
+</head>
+<body>
+  <h1>Bar Chart Generator</h1>
+  <label>Enter numbers separated by commas:</label><br><br>
+  <input type="text" id="numbers" placeholder="25, 50, 10, 80, 45">
+  <button id="generateBtn">Generate Chart</button>
+
+  <div id="chart"></div>
+
+  <script src="lab4.js"></script>
+</body>
+</html>
